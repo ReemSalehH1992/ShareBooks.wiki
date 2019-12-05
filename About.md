@@ -1,0 +1,1 @@
+About page is detailing all the functionalities provided by our website .
